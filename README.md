@@ -1,4 +1,4 @@
-# Nederlands IPTV — 4K IPTV Nederland & Anti-Freeze Gids (2026)
+# Nederlands IPTV — 4K IPTV Nederland & Anti-Freeze Gids (2027)
 
 Officiële documentatie voor **Nederlands IPTV** ([https://nederlandsiptv.store/](https://nederlandsiptv.store/)).
 
